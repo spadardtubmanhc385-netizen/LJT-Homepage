@@ -42,11 +42,9 @@ Publications
 ======
 My publications are listed below (a dedicated [Publications page](/publications/) is also available).
 
-<ul>
 {% for post in site.publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}
-</ul>
 
 Contact
 ======
