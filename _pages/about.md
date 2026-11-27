@@ -43,12 +43,10 @@ Publications
 My publications are listed below (a dedicated [Publications page](/publications/) is also available).
 
 <ul>
-{% for post in site.publications %}
+{% for post in site.publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}
 </ul>
-
-You can also find my articles on my [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate) profile.
 
 Contact
 ======
