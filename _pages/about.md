@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in the [HKUST NLP Group](https://nlp.ust.hk/), advised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
+I am a first-year PhD candidate at the HKUST NLP Group, supervised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
 
 My research focuses on natural language processing and machine learning. My research interests include:
 - LLM Reasoning and Reinforcement Learning
@@ -29,6 +29,14 @@ Research Experience
   * Advisor: Zifei Shan
 * Research Intern, Shanghai AI Lab (June 2023 – December 2023)
   * Advisor: Prof. Yu Cheng
+
+Skills
+======
+* Natural Language Processing
+* Machine Learning
+* LLM Reasoning and Reinforcement Learning
+* Hallucination in Vision-Language Models (VLM)
+* LLM truthfulness and Interpretability
 
 Publications
 ======
